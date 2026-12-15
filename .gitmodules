@@ -1,0 +1,9 @@
+[submodule "ziwei-doushu"]
+	path = ziwei-doushu
+	url = ../ziwei-doushu.git
+[submodule "fitness-tracker"]
+	path = fitness-tracker
+	url = ../fitness-tracker.git
+[submodule "ecommerce-analytics"]
+	path = ecommerce-analytics
+	url = ../ecommerce-analytics.git
