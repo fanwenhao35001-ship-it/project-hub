@@ -4,9 +4,9 @@
 
 | 项目 | 可以试什么 | 运行环境 |
 | --- | --- | --- |
-| [紫微斗数排盘系统](./ziwei-doushu) | 对照两个时辰的十二宫 | Node.js |
-| [私人减脂 App](./fitness-tracker) | 搜索食材、按克记餐、记录体重 | Python 和 Node.js |
-| [电商竞品数据分析系统](./ecommerce-analytics) | 生成虚构日报，校验后导出趋势工作簿 | Python |
+| [紫微斗数排盘系统](https://github.com/fanwenhao35001-ship-it/ziwei-doushu) | 对照两个时辰的十二宫 | Node.js |
+| [私人减脂 App](https://github.com/fanwenhao35001-ship-it/fitness-tracker) | 搜索食材、按克记餐、记录体重 | Python 和 Node.js |
+| [电商竞品数据分析系统](https://github.com/fanwenhao35001-ship-it/ecommerce-analytics) | 生成虚构日报，校验后导出趋势工作簿 | Python |
 
 ## 一次获取三个项目
 
